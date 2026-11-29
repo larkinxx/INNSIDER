@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-e9df991c0272",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "WSJ: Citigroup проводит перестановки в топ-менеджменте из-за бухгалтерской ошибки на $35 млрд",
+  "url": "https://www.kommersant.ru/doc/9145323",
+  "publishedAt": "2026-11-29T13:42:58.000Z",
+  "text": "Антонелли выиграл Гран-при Катара «Формулы-1»\nСпорт 20:45",
+  "fetchedAt": "2026-11-29T17:48:36.995Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}
