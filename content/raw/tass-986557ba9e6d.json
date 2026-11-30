@@ -1,0 +1,15 @@
+{
+  "id": "tass-986557ba9e6d",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Калуги ввели ограничения",
+  "url": "https://tass.ru/ekonomika/28366999",
+  "publishedAt": "2026-11-29T19:49:09.000Z",
+  "text": "Они необходимы для безопасности полетов",
+  "fetchedAt": "2026-11-30T00:10:31.842Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
