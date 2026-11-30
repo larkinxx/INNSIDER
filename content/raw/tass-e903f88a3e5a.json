@@ -1,0 +1,14 @@
+{
+  "id": "tass-e903f88a3e5a",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В РФ с 1 декабря меняется порядок взимания сбора за возврат ж/д билетов",
+  "url": "https://tass.ru/ekonomika/28370461",
+  "publishedAt": "2026-11-30T21:21:58.000Z",
+  "text": "Сумма сбора составит от 1 до 10% от стоимости билета",
+  "fetchedAt": "2026-11-30T22:30:49.652Z",
+  "drafted": false
+}
