@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-5d5cd27b9c86",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "«Аэрофлот» подтвердил планы по дивидендам за 2026 год",
+  "url": "https://www.kommersant.ru/doc/9148299",
+  "publishedAt": "2026-12-02T16:01:18.000Z",
+  "text": "Вековищев взял серебро ЧМ на короткой воде на дистанции 400 м вольным стилем\nСпорт 16:20",
+  "fetchedAt": "2026-12-03T13:21:02.978Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: дивиденды компаний"
+}

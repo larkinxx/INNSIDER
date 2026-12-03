@@ -1,0 +1,14 @@
+{
+  "id": "tass-06a99c703dfa",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В России доля карт в оплате покупок за год снизилась на 6 п. п.",
+  "url": "https://tass.ru/ekonomika/28381283",
+  "publishedAt": "2026-12-03T12:34:42.000Z",
+  "text": "На банковские карты приходятся 58% от всех операций",
+  "fetchedAt": "2026-12-03T13:20:44.282Z",
+  "drafted": false
+}
