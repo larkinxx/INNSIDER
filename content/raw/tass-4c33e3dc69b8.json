@@ -1,0 +1,14 @@
+{
+  "id": "tass-4c33e3dc69b8",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Российский рынок акций закрылся снижением основных индексов",
+  "url": "https://tass.ru/ekonomika/28385991",
+  "publishedAt": "2026-12-04T17:14:41.000Z",
+  "text": "Индекс Мосбиржи уменьшился на 1,5%",
+  "fetchedAt": "2026-12-04T17:55:57.313Z",
+  "drafted": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-afcd39bf8f2c",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Акции Nvidia упали почти на 8% после сообщений о переносе квартального отчета",
+  "url": "https://www.kommersant.ru/doc/9163897",
+  "publishedAt": "2026-12-04T15:40:53.000Z",
+  "text": "Почти полторы сотни крымских госслужащих наказали за нарушения в области защиты информации\nПроисшествия 20:53",
+  "fetchedAt": "2026-12-04T17:56:10.954Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}
