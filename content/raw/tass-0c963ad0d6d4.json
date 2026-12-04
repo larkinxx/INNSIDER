@@ -1,0 +1,15 @@
+{
+  "id": "tass-0c963ad0d6d4",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "ЦБ выпустит памятную серебряную монету, посвященную фигурному катанию",
+  "url": "https://tass.ru/ekonomika/28383697",
+  "publishedAt": "2026-12-04T07:46:34.000Z",
+  "text": "Тираж составит 3 тыс. единиц",
+  "fetchedAt": "2026-12-04T08:35:09.209Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: памятные монеты"
+}
