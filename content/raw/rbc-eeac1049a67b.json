@@ -1,0 +1,15 @@
+{
+  "id": "rbc-eeac1049a67b",
+  "sourceId": "rbc",
+  "sourceName": "РБК",
+  "kind": "Новости",
+  "official": false,
+  "category": "",
+  "title": "Новая куртка Хуанга",
+  "url": "https://www.rbc.ru/photoslider/6b1308cb632d4f1cf3f2cb26",
+  "publishedAt": "2026-12-04T18:42:18.000Z",
+  "text": "Новая куртка Хуанга",
+  "fetchedAt": "2026-12-05T00:55:57.892Z",
+  "drafted": true,
+  "skipReason": "Новость не имеет практического значения для граждан или малого бизнеса."
+}
