@@ -1,0 +1,15 @@
+{
+  "id": "rbc-b6951b40b9f3",
+  "sourceId": "rbc",
+  "sourceName": "РБК",
+  "kind": "Новости",
+  "official": false,
+  "category": "",
+  "title": "Елочки",
+  "url": "https://www.rbc.ru/photoslider/6b144d7af9e4f27e9988ada1",
+  "publishedAt": "2026-12-05T17:48:21.000Z",
+  "text": "Елочки",
+  "fetchedAt": "2026-12-05T17:57:04.246Z",
+  "drafted": true,
+  "skipReason": "Новость не содержит экономической или практической информации для граждан и бизнеса."
+}
