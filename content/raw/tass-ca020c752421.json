@@ -1,0 +1,14 @@
+{
+  "id": "tass-ca020c752421",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Биткойн растет более чем на 10%",
+  "url": "https://tass.ru/ekonomika/28390483",
+  "publishedAt": "2026-12-07T06:43:55.000Z",
+  "text": "К 09:47 мск криптовалюта находилась на отметке в $48,396 тыс.",
+  "fetchedAt": "2026-12-07T08:03:36.669Z",
+  "drafted": false
+}

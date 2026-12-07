@@ -1,0 +1,14 @@
+{
+  "id": "tass-f300ad2a6440",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Летающий автомобиль компании Aridge совершил первый публичный полет",
+  "url": "https://tass.ru/ekonomika/28390463",
+  "publishedAt": "2026-12-07T06:36:01.000Z",
+  "text": "После успешной демонстрации машины предприятие подписало меморандум о взаимопонимании с авиакомпанией Garuda Indonesia",
+  "fetchedAt": "2026-12-07T08:03:36.941Z",
+  "drafted": false
+}

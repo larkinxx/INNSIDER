@@ -1,0 +1,14 @@
+{
+  "id": "tass-859e5a05a308",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Самары задерживаются прилет и вылет 20 рейсов",
+  "url": "https://tass.ru/ekonomika/28390481",
+  "publishedAt": "2026-12-07T06:58:14.000Z",
+  "text": "Еще два отменены",
+  "fetchedAt": "2026-12-07T08:03:36.398Z",
+  "drafted": false
+}
