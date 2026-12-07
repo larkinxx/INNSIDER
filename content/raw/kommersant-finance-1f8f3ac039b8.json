@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-1f8f3ac039b8",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Акции Tesla упали более чем на 10% после срыва сделки со SpaceX",
+  "url": "https://www.kommersant.ru/doc/9165518",
+  "publishedAt": "2026-12-07T14:57:19.000Z",
+  "text": "Политологу-иноагенту Кыневу предъявили обвинение в окончательной редакции\nПроисшествия 00:50",
+  "fetchedAt": "2026-12-07T21:51:32.443Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}

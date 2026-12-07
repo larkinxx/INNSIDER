@@ -1,0 +1,14 @@
+{
+  "id": "tass-3504d74ccd2f",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В VK заявили, что не ограничивают работу \"ВКонтакте\" в Таиланде",
+  "url": "https://tass.ru/ekonomika/28392961",
+  "publishedAt": "2026-12-07T18:58:53.000Z",
+  "text": "В компании отметили, что сбои могут быть связаны с переключением VPN",
+  "fetchedAt": "2026-12-07T21:51:14.153Z",
+  "drafted": false
+}

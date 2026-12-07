@@ -1,0 +1,15 @@
+{
+  "id": "tass-3d6b2e1bc5a7",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Цена нефти Brent опустилась ниже $90 впервые с 25 ноября",
+  "url": "https://tass.ru/ekonomika/28392983",
+  "publishedAt": "2026-12-07T19:33:38.000Z",
+  "text": "По данным на 22:29 мск, стоимость падала на 1,99%, до $89,81 за баррель",
+  "fetchedAt": "2026-12-07T21:51:13.907Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}

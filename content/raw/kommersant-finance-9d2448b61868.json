@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-9d2448b61868",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Акционеры «Фосагро» одобрили дивиденды за девять месяцев",
+  "url": "https://www.kommersant.ru/doc/9165201",
+  "publishedAt": "2026-12-07T10:56:42.000Z",
+  "text": "Политологу-иноагенту Кыневу предъявили обвинение в окончательной редакции\nПроисшествия 00:50",
+  "fetchedAt": "2026-12-07T21:51:34.074Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: дивиденды компаний"
+}

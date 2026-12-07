@@ -1,0 +1,14 @@
+{
+  "id": "tass-b4d1eb2725ac",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Стратегические запасы нефти США упали до минимума с июня 1982 года",
+  "url": "https://tass.ru/ekonomika/28392857",
+  "publishedAt": "2026-12-07T17:32:59.000Z",
+  "text": "Показатель сократился до 267,1 млн баррелей",
+  "fetchedAt": "2026-12-07T21:51:14.645Z",
+  "drafted": false
+}
