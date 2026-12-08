@@ -1,0 +1,15 @@
+{
+  "id": "tass-427daa10200c",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропортах Пензы и Саратова ввели ограничения",
+  "url": "https://tass.ru/ekonomika/28396943",
+  "publishedAt": "2026-12-08T19:18:23.000Z",
+  "text": "Прием и выпуск самолетов приостановили",
+  "fetchedAt": "2026-12-08T20:23:26.793Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}

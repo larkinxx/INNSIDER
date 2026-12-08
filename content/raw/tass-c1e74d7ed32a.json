@@ -1,0 +1,14 @@
+{
+  "id": "tass-c1e74d7ed32a",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Western Union закрыла сделку по продаже российской \"дочки\"",
+  "url": "https://tass.ru/ekonomika/28396825",
+  "publishedAt": "2026-12-08T17:55:03.000Z",
+  "text": "Согласно данным ЕГРЮЛ, 100% долей российской \"дочки\" Western Union перешли в собственность \"Софтэкса\" 7 декабря",
+  "fetchedAt": "2026-12-08T20:23:27.987Z",
+  "drafted": false
+}

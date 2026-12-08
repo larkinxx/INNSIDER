@@ -1,0 +1,15 @@
+{
+  "id": "tass-cbe1d3ed2691",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В работе Character AI произошел сбой",
+  "url": "https://tass.ru/ekonomika/28397005",
+  "publishedAt": "2026-12-08T20:15:52.000Z",
+  "text": "Проблемы с доступом начинаются при написании промта",
+  "fetchedAt": "2026-12-08T20:23:25.857Z",
+  "drafted": true,
+  "skipReason": "Новость о техническом сбое в сервисе Character AI не имеет практического значения для личных финансов граждан или работы малого бизнеса."
+}
