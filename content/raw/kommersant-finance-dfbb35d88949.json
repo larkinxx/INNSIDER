@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-dfbb35d88949",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Цена нефти Brent опустилась ниже $86 впервые с конца ноября",
+  "url": "https://www.kommersant.ru/doc/9168742",
+  "publishedAt": "2026-12-11T08:21:34.000Z",
+  "text": "Число сбитых БПЛА вблизи Москвы достигло 98\nПроисшествия 23:35",
+  "fetchedAt": "2026-12-11T20:49:48.663Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}

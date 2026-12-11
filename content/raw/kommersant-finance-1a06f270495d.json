@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-1a06f270495d",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Индекс Мосбиржи впервые с начала сентября опустился ниже 2200 пунктов",
+  "url": "https://www.kommersant.ru/doc/9182868",
+  "publishedAt": "2026-12-11T15:20:52.000Z",
+  "text": "Число сбитых БПЛА вблизи Москвы достигло 98\nПроисшествия 23:35",
+  "fetchedAt": "2026-12-11T20:49:47.471Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}

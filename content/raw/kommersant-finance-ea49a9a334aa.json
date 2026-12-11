@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-ea49a9a334aa",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Цена Brent опустилась ниже $85 впервые с 26 августа",
+  "url": "https://www.kommersant.ru/doc/9182697",
+  "publishedAt": "2026-12-11T12:30:15.000Z",
+  "text": "Число сбитых БПЛА вблизи Москвы достигло 98\nПроисшествия 23:35",
+  "fetchedAt": "2026-12-11T20:49:48.435Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}
