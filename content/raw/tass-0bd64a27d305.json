@@ -1,0 +1,15 @@
+{
+  "id": "tass-0bd64a27d305",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Кирова сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28414057",
+  "publishedAt": "2026-12-14T06:39:24.000Z",
+  "text": "Об этом сообщила Росавиация",
+  "fetchedAt": "2026-12-14T07:50:21.960Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}

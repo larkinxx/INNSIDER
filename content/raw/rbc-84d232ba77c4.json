@@ -1,0 +1,15 @@
+{
+  "id": "rbc-84d232ba77c4",
+  "sourceId": "rbc",
+  "sourceName": "РБК",
+  "kind": "Новости",
+  "official": false,
+  "category": "",
+  "title": "Метеорный поток Геминиды",
+  "url": "https://www.rbc.ru/photoslider/6b1f96b7af0ad24a4096a507",
+  "publishedAt": "2026-12-14T07:12:42.000Z",
+  "text": "Метеорный поток Геминиды",
+  "fetchedAt": "2026-12-14T07:50:15.885Z",
+  "drafted": true,
+  "skipReason": "Новость не относится к экономике, личным финансам или бизнесу и не имеет практического значения для читателей."
+}
