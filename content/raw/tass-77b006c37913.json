@@ -1,0 +1,15 @@
+{
+  "id": "tass-77b006c37913",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Геленджика ввели ограничения",
+  "url": "https://tass.ru/ekonomika/28425187",
+  "publishedAt": "2026-12-16T20:54:29.000Z",
+  "text": "Прием и выпуск самолетов приостановили",
+  "fetchedAt": "2026-12-16T21:42:22.790Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
