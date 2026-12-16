@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-d48a4b149931",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Нефть Brent подешевела до $83,51 за баррель",
+  "url": "https://www.kommersant.ru/doc/9185829",
+  "publishedAt": "2026-12-15T16:08:54.000Z",
+  "text": "Трамп призвал Зеленского провести выборы на Украине\nМир 03:39",
+  "fetchedAt": "2026-12-16T01:08:38.638Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}
