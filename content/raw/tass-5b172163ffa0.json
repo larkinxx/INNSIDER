@@ -1,0 +1,14 @@
+{
+  "id": "tass-5b172163ffa0",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Взлом Binance на $6,39 млрд сделал 2026 год рекордным для крипторынка",
+  "url": "https://tass.ru/ekonomika/28425303",
+  "publishedAt": "2026-12-16T22:22:15.000Z",
+  "text": "По данным CertiK, с 1 января по 14 декабря зафиксировано 850 инцидентов, валовые потери - $9,62 млрд",
+  "fetchedAt": "2026-12-17T02:22:57.448Z",
+  "drafted": false
+}
