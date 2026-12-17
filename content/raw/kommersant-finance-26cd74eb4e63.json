@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-26cd74eb4e63",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Индекс Мосбиржи опустился ниже 2200 пунктов",
+  "url": "https://www.kommersant.ru/doc/9187780",
+  "publishedAt": "2026-12-17T15:28:00.000Z",
+  "text": "Академия журналистики «Коммерсантъ» завершила образовательный сезон 2026 года\nКоммерсантъ. Технологии 19:30",
+  "fetchedAt": "2026-12-17T16:31:49.693Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}
