@@ -1,0 +1,14 @@
+{
+  "id": "tass-497393bacb7c",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В Coolify нашли уязвимость с оценкой 9,9 из 10",
+  "url": "https://tass.ru/ekonomika/28430029",
+  "publishedAt": "2026-12-17T22:32:03.000Z",
+  "text": "Брешь нашли специалисты Yandex Security при помощи ИИ-инструментов",
+  "fetchedAt": "2026-12-18T00:34:29.151Z",
+  "drafted": false
+}
