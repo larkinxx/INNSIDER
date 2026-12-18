@@ -1,0 +1,15 @@
+{
+  "id": "tass-d55b0eef9802",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Аэропорт Ижевска возобновил прием и выпуск самолетов",
+  "url": "https://tass.ru/ekonomika/28434309",
+  "publishedAt": "2026-12-18T22:31:20.000Z",
+  "text": "",
+  "fetchedAt": "2026-12-18T22:46:12.153Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
