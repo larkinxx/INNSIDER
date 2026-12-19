@@ -1,0 +1,14 @@
+{
+  "id": "tass-1343b9b6c428",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В Samsung Galaxy Store устранили ошибку доступа к личным данным",
+  "url": "https://tass.ru/ekonomika/28435749",
+  "publishedAt": "2026-12-19T19:25:05.000Z",
+  "text": "Обновление опубликовано отдельно от декабрьского пакета безопасности для смартфонов Galaxy",
+  "fetchedAt": "2026-12-19T22:06:13.467Z",
+  "drafted": false
+}
