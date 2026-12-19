@@ -1,0 +1,15 @@
+{
+  "id": "tass-891f1e4af88b",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Аэропорт Перми возобновил прием и выпуск самолетов",
+  "url": "https://tass.ru/ekonomika/28434327",
+  "publishedAt": "2026-12-18T22:56:25.000Z",
+  "text": "Временные ограничения сняли",
+  "fetchedAt": "2026-12-19T02:07:08.387Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
