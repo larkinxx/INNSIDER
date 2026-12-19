@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-41be3014f19c",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Euroclear обжаловал в Верховном суде взыскание €200 млрд по иску ЦБ",
+  "url": "https://www.kommersant.ru/doc/9203535",
+  "publishedAt": "2026-12-19T09:04:59.000Z",
+  "text": "Сенат США проведет слушания о решении Трампа начать войну с Ираном\nМир 17:03",
+  "fetchedAt": "2026-12-19T14:08:07.685Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}
