@@ -1,0 +1,15 @@
+{
+  "id": "tass-463b03adda24",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропортах Пензы и Тамбова сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28435909",
+  "publishedAt": "2026-12-19T23:46:25.000Z",
+  "text": "Их вводили для обеспечения безопасности полетов",
+  "fetchedAt": "2026-12-20T00:55:17.072Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
