@@ -1,0 +1,15 @@
+{
+  "id": "tass-13722954cbfb",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Tesla планирует нанять несколько тысяч новых сотрудников",
+  "url": "https://tass.ru/ekonomika/28436599",
+  "publishedAt": "2026-12-20T11:57:54.000Z",
+  "text": "Это необходимо для расширения завода в ФРГ",
+  "fetchedAt": "2026-12-20T13:16:51.494Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}
