@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-360e986e5bc8",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Австрия одобрила разблокировку акций Strabag для возмещения убытков RBI",
+  "url": "https://www.kommersant.ru/doc/9205200",
+  "publishedAt": "2026-12-21T17:31:46.000Z",
+  "text": "В Польше назвали ошибку стран Запада в конфликте на Украине\nМир 21:48",
+  "fetchedAt": "2026-12-21T18:55:27.671Z",
+  "drafted": true,
+  "skipReason": "Новость не имеет отношения к экономике граждан или малого бизнеса, это политическое заявление."
+}
