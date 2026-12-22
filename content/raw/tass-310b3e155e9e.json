@@ -1,0 +1,15 @@
+{
+  "id": "tass-310b3e155e9e",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "GitHub отключил семь нейросетей в помощнике Copilot за неделю",
+  "url": "https://tass.ru/ekonomika/28444231",
+  "publishedAt": "2026-12-22T20:02:00.000Z",
+  "text": "В их числе Claude Fable 5, Gemini 3.8 Flash, Gemini 4 Argon и Grok 4.6",
+  "fetchedAt": "2026-12-22T21:56:27.411Z",
+  "drafted": true,
+  "skipReason": "Новость касается технического отключения нейросетей на платформе для разработчиков и не имеет прямого практического значения для личных финансов граждан или малого бизнеса."
+}
