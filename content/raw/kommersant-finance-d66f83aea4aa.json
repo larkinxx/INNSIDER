@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-d66f83aea4aa",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Индекс РТС упал ниже 800 пунктов впервые с 3 сентября",
+  "url": "https://www.kommersant.ru/doc/9205397",
+  "publishedAt": "2026-12-22T05:29:20.000Z",
+  "text": "Aston Martin показала «Дредноут» для Фернандо Алонсо\nАвтопилот 11:48",
+  "fetchedAt": "2026-12-22T08:51:45.809Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}
