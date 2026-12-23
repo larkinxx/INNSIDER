@@ -1,0 +1,14 @@
+{
+  "id": "tass-fd865661d0a6",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В России инфляция с 15 по 21 декабря составила 0,26%",
+  "url": "https://tass.ru/ekonomika/28448011",
+  "publishedAt": "2026-12-23T16:00:14.000Z",
+  "text": "С начала декабря потребительские цены в стране выросли на 0,82%",
+  "fetchedAt": "2026-12-23T17:15:55.079Z",
+  "drafted": false
+}

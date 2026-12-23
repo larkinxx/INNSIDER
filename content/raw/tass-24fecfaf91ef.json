@@ -1,0 +1,14 @@
+{
+  "id": "tass-24fecfaf91ef",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В России инфляция с начала года составила 7,82%",
+  "url": "https://tass.ru/ekonomika/28448077",
+  "publishedAt": "2026-12-23T16:15:18.000Z",
+  "text": "На продовольственные товары динамика цен составила 0,49%",
+  "fetchedAt": "2026-12-23T17:15:53.768Z",
+  "drafted": false
+}

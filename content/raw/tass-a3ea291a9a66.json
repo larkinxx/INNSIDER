@@ -1,0 +1,14 @@
+{
+  "id": "tass-a3ea291a9a66",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В России бензин за неделю подорожал в среднем на 28 копеек",
+  "url": "https://tass.ru/ekonomika/28448017",
+  "publishedAt": "2026-12-23T16:00:38.000Z",
+  "text": "Его стоимость достигла 76,68 рубля за 1 л",
+  "fetchedAt": "2026-12-23T17:15:54.788Z",
+  "drafted": false
+}
