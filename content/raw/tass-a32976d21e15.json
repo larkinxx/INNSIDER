@@ -1,0 +1,15 @@
+{
+  "id": "tass-a32976d21e15",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "FT: глава Rheinmetall потерял более €4 млн на падении акций",
+  "url": "https://tass.ru/ekonomika/28446157",
+  "publishedAt": "2026-12-23T09:29:58.000Z",
+  "text": "Армин Паппергер вложился в акции собственной компании",
+  "fetchedAt": "2026-12-23T09:55:45.713Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}

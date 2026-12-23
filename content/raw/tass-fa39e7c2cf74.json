@@ -1,0 +1,15 @@
+{
+  "id": "tass-fa39e7c2cf74",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Bloomberg: Япония может потратить на обслуживание госдолга рекордные $215 млрд",
+  "url": "https://tass.ru/ekonomika/28446083",
+  "publishedAt": "2026-12-23T09:24:10.000Z",
+  "text": "",
+  "fetchedAt": "2026-12-23T09:55:46.109Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}

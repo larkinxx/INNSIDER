@@ -1,0 +1,15 @@
+{
+  "id": "tass-49cd51ebc392",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Нового Уренгоя сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28446109",
+  "publishedAt": "2026-12-23T09:15:16.000Z",
+  "text": "Об этом сообщила Росавиация",
+  "fetchedAt": "2026-12-23T09:55:46.637Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
