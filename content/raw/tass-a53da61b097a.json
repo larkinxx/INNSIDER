@@ -1,0 +1,15 @@
+{
+  "id": "tass-a53da61b097a",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "The Economist назвал лучшего гендиректора года",
+  "url": "https://tass.ru/ekonomika/28448655",
+  "publishedAt": "2026-12-23T23:46:11.000Z",
+  "text": "Им стал генеральный директор Dell Technologies Майкл Делл",
+  "fetchedAt": "2026-12-24T02:36:05.207Z",
+  "drafted": true,
+  "skipReason": "Новость о кадровом рейтинге журнала The Economist и названии лучшего гендиректора года не имеет практического значения для граждан или малого бизнеса."
+}
