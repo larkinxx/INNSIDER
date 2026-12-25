@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-f3faa3599ff7",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Акционеры «Роснефти» утвердили дивиденды за девять месяцев",
+  "url": "https://www.kommersant.ru/doc/9224490",
+  "publishedAt": "2026-12-25T19:36:24.000Z",
+  "text": "Жительницу Рязанской области приговорили к восьми годам за «звезды» в Telegram\nПроисшествия 01:21",
+  "fetchedAt": "2026-12-25T22:51:47.613Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: дивиденды компаний"
+}
