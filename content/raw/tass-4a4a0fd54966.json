@@ -1,0 +1,15 @@
+{
+  "id": "tass-4a4a0fd54966",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Ижевска сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28456221",
+  "publishedAt": "2026-12-26T12:20:16.000Z",
+  "text": "Об этом заявили в Росавиации",
+  "fetchedAt": "2026-12-26T16:21:30.322Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
