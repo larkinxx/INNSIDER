@@ -1,0 +1,15 @@
+{
+  "id": "tass-17b74c99abd8",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропортах Самары и Ульяновска сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28455863",
+  "publishedAt": "2026-12-26T07:47:01.000Z",
+  "text": "Их вводили для безопасности полетов",
+  "fetchedAt": "2026-12-26T09:54:21.048Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}

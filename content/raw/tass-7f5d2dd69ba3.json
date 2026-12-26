@@ -1,0 +1,15 @@
+{
+  "id": "tass-7f5d2dd69ba3",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Астрахани сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28456043",
+  "publishedAt": "2026-12-26T09:29:12.000Z",
+  "text": "Об этом заявили в Росавиации",
+  "fetchedAt": "2026-12-26T09:54:20.122Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
