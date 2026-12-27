@@ -1,0 +1,15 @@
+{
+  "id": "tass-7d6542c8617f",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Аэропорт Пензы возобновил прием и выпуск самолетов",
+  "url": "https://tass.ru/ekonomika/28456757",
+  "publishedAt": "2026-12-26T23:42:19.000Z",
+  "text": "Временные ограничения сняли",
+  "fetchedAt": "2026-12-27T00:44:39.787Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
