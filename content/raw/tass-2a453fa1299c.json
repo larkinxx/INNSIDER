@@ -1,0 +1,14 @@
+{
+  "id": "tass-2a453fa1299c",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Хакеры могут подделывать команды спутникам из-за ошибок в библиотеке NASA",
+  "url": "https://tass.ru/ekonomika/28457973",
+  "publishedAt": "2026-12-27T18:19:19.000Z",
+  "text": "Специалисты нашли две уязвимости",
+  "fetchedAt": "2026-12-27T19:44:13.408Z",
+  "drafted": false
+}
