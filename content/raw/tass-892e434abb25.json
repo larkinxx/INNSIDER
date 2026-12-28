@@ -1,0 +1,15 @@
+{
+  "id": "tass-892e434abb25",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Сочи ввели ограничения",
+  "url": "https://tass.ru/ekonomika/28458163",
+  "publishedAt": "2026-12-27T22:45:38.000Z",
+  "text": "Они необходимы для обеспечения безопасности полетов",
+  "fetchedAt": "2026-12-27T23:50:28.802Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
