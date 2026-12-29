@@ -1,0 +1,15 @@
+{
+  "id": "tass-f1503d681068",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Цена Brent опустилась ниже $89 впервые с 18 декабря",
+  "url": "https://tass.ru/ekonomika/28465565",
+  "publishedAt": "2026-12-29T20:51:14.000Z",
+  "text": "К 23:46 мск показатель ускорил снижение до $88,97",
+  "fetchedAt": "2026-12-29T23:35:00.927Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}
