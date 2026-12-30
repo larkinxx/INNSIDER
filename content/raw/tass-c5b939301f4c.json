@@ -1,0 +1,14 @@
+{
+  "id": "tass-c5b939301f4c",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Маск обвинил NYT во лжи после публикации расследования о SpaceX",
+  "url": "https://tass.ru/ekonomika/28468943",
+  "publishedAt": "2026-12-30T22:00:10.000Z",
+  "text": "Газета утверждала, что компания копирует технологии Anthropic",
+  "fetchedAt": "2026-12-30T23:42:48.019Z",
+  "drafted": false
+}

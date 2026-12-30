@@ -1,0 +1,15 @@
+{
+  "id": "kommersant-finance-7b73a309acc8",
+  "sourceId": "kommersant-finance",
+  "sourceName": "Коммерсантъ",
+  "kind": "Финансы",
+  "official": false,
+  "category": "Индустрии",
+  "title": "Акции Tesla завершают 2026 год в минусе впервые за четыре года",
+  "url": "https://www.kommersant.ru/doc/9227425",
+  "publishedAt": "2026-12-30T17:14:53.000Z",
+  "text": "Более 30 тыс. человек остались без воды из-за прорыва трубы в Ростовской области\nПроисшествия 02:34",
+  "fetchedAt": "2026-12-30T23:42:58.447Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: зарубежная новость без связи с Россией"
+}
