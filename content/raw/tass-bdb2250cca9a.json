@@ -1,0 +1,15 @@
+{
+  "id": "tass-bdb2250cca9a",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Рынок акций РФ снижается в начале торгов",
+  "url": "https://tass.ru/ekonomika/28466395",
+  "publishedAt": "2026-12-30T06:02:51.000Z",
+  "text": "К 09:05 юань находился на отметке в 12,3 рубля",
+  "fetchedAt": "2026-12-30T06:19:49.199Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: биржевые сводки"
+}
