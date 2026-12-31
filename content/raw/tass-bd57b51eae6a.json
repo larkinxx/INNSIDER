@@ -1,0 +1,15 @@
+{
+  "id": "tass-bd57b51eae6a",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Индекс Шанхайской фондовой биржи за 2026 год снизился на 9%",
+  "url": "https://tass.ru/ekonomika/28469593",
+  "publishedAt": "2026-12-31T08:59:46.000Z",
+  "text": "Shenzhen Component упал на 22,4%",
+  "fetchedAt": "2026-12-31T10:50:17.154Z",
+  "drafted": true,
+  "skipReason": "Новость о динамике китайских фондовых индексов не оказывает прямого влияния на личные финансы граждан и малый бизнес."
+}
