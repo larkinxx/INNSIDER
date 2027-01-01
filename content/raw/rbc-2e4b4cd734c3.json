@@ -1,0 +1,15 @@
+{
+  "id": "rbc-2e4b4cd734c3",
+  "sourceId": "rbc",
+  "sourceName": "РБК",
+  "kind": "Новости",
+  "official": false,
+  "category": "",
+  "title": "Взрыв костра",
+  "url": "https://www.rbc.ru/photoslider/6b37ba30f38a5169443fa256",
+  "publishedAt": "2027-01-01T14:46:37.000Z",
+  "text": "Взрыв костра",
+  "fetchedAt": "2027-01-01T16:46:05.532Z",
+  "drafted": true,
+  "skipReason": "Новость не содержит финансово-экономической информации и не имеет практической пользы для личных финансов или бизнеса."
+}

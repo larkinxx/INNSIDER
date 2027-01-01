@@ -1,0 +1,15 @@
+{
+  "id": "rbc-6e71f9d45497",
+  "sourceId": "rbc",
+  "sourceName": "РБК",
+  "kind": "Новости",
+  "official": false,
+  "category": "",
+  "title": "Новый год в Мар-а-Лаго",
+  "url": "https://www.rbc.ru/photoslider/6b37b27ba857a3179da942b9",
+  "publishedAt": "2027-01-01T14:20:18.000Z",
+  "text": "Новый год в Мар-а-Лаго",
+  "fetchedAt": "2027-01-01T16:46:05.797Z",
+  "drafted": true,
+  "skipReason": "Новость не имеет практической ценности для граждан и бизнеса (светская хроника/фотогалерея)."
+}
