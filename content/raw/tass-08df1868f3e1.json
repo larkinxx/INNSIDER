@@ -1,0 +1,14 @@
+{
+  "id": "tass-08df1868f3e1",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Размер МРОТ в России с 2027 года составит 28 935 рублей",
+  "url": "https://tass.ru/ekonomika/28468243",
+  "publishedAt": "2026-12-31T21:05:00.000Z",
+  "text": "В 2026 году показатель был 27 093 рублей",
+  "fetchedAt": "2027-01-01T00:31:31.159Z",
+  "drafted": false
+}

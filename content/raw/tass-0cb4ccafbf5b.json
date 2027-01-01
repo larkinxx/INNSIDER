@@ -1,0 +1,14 @@
+{
+  "id": "tass-0cb4ccafbf5b",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Тарифы \"Транснефти\" на прокачку нефти и нефтепродуктов увеличили на 5%",
+  "url": "https://tass.ru/ekonomika/28464881",
+  "publishedAt": "2026-12-31T21:02:00.000Z",
+  "text": "В 2026 году рост тарифов составил 5,1%",
+  "fetchedAt": "2027-01-01T00:31:32.723Z",
+  "drafted": false
+}

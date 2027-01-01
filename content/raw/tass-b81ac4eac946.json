@@ -1,0 +1,14 @@
+{
+  "id": "tass-b81ac4eac946",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В России официально заработал ГОСТ на русскую кухню",
+  "url": "https://tass.ru/ekonomika/28464791",
+  "publishedAt": "2026-12-31T21:01:00.000Z",
+  "text": "Документ детально описывает рецептуру 132 блюд",
+  "fetchedAt": "2027-01-01T00:31:33.641Z",
+  "drafted": false
+}

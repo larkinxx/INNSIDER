@@ -1,0 +1,14 @@
+{
+  "id": "tass-93fbed7f3fee",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "Минимальные цены на крепкий алкоголь повысили",
+  "url": "https://tass.ru/ekonomika/28464889",
+  "publishedAt": "2026-12-31T21:02:00.000Z",
+  "text": "Стоимость водки выросла до 439 рублей за 0,5 л, бренди - до 639 рублей",
+  "fetchedAt": "2027-01-01T00:31:32.631Z",
+  "drafted": false
+}
