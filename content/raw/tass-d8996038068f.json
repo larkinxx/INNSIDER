@@ -1,0 +1,15 @@
+{
+  "id": "tass-d8996038068f",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "В аэропорту Внуково сняли ограничения",
+  "url": "https://tass.ru/ekonomika/28471557",
+  "publishedAt": "2027-01-02T01:27:19.000Z",
+  "text": "Аэропорт не принимал и не отправлял самолеты",
+  "fetchedAt": "2027-01-02T03:27:52.193Z",
+  "drafted": true,
+  "skipReason": "отсеяно до ИИ: ограничения в аэропортах"
+}
