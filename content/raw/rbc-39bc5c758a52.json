@@ -1,0 +1,15 @@
+{
+  "id": "rbc-39bc5c758a52",
+  "sourceId": "rbc",
+  "sourceName": "РБК",
+  "kind": "Новости",
+  "official": false,
+  "category": "",
+  "title": "Манулы",
+  "url": "https://www.rbc.ru/photoslider/6b3923b3958a55648f6ee922",
+  "publishedAt": "2027-01-02T16:21:37.000Z",
+  "text": "Манулы",
+  "fetchedAt": "2027-01-02T18:21:19.193Z",
+  "drafted": true,
+  "skipReason": "Новость не имеет отношения к экономике, личным финансам или малому бизнесу."
+}

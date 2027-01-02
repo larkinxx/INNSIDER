@@ -1,0 +1,14 @@
+{
+  "id": "tass-8cc594da5c62",
+  "sourceId": "tass",
+  "sourceName": "ТАСС",
+  "kind": "Новости",
+  "official": false,
+  "category": "Экономика и бизнес",
+  "title": "На ЗАЭС восстановили внешнее электроснабжение",
+  "url": "https://tass.ru/ekonomika/28473383",
+  "publishedAt": "2027-01-02T15:21:32.000Z",
+  "text": "Радиационный фон находится в норме",
+  "fetchedAt": "2027-01-02T18:21:22.510Z",
+  "drafted": false
+}
